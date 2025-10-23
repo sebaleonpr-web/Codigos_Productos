@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "461378634679",
+    "project_id": "certamen-2-android-productos",
+    "storage_bucket": "certamen-2-android-productos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:461378634679:android:ebc42a35215b9d72efde32",
+        "android_client_info": {
+          "package_name": "com.example.codigos_productos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACl-MAv3cgoL6RaMy3XAya0UZFWW4H5b4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
